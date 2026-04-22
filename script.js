@@ -1,4 +1,4 @@
-let numUm = Number(prompt("Digite um número inteiro"));
+let numUm = parseInt(prompt("Digite um número inteiro"));
 
 if (isNaN(numUm)) {
     alert("Você não digitou um número");
